@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+     <link rel="icon" type="image/png" sizes="512x512" href="icons/icon-512.png">
+
+    <title>Diario de Bordo</title>
+</head>
+<body>
+    <header>
+        <h1>Diario de Bordo</h1>
+        <button id="btn-instalar" hidden>Instalar</button>
+    </header>
+
+    <main>
+        <section>
+            <form id="form-entrada">
+                <label for="titulo">Título:</label>
+                <input type="text" id="titulo" required/>
+                <label for="data">Data:</label>
+                  <input type="date" id="data" required/>
+                <label for="descricao">Descrição:</label>
+                <textarea id="descricao" rows="3" required></textarea>
+                <button type="submit">Registrar</button>
+            </form>
+        </section>
+    
+        <section>
+            <h2>Entradas Registradas</h2>
+        <p id="estado-vazio">Nenhuma entrada registrada ainda.</p>
+        <ul id="lista-entradas"></ul>
+        </section>
+            
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
